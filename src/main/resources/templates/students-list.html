@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>
+			Students-List
+		</title>
+	</head>
+	<body>
+		<h1>Products LIst</h1>
+		<table>
+			<tr>
+				<th>ID</th>
+				<th>Name</th>
+				<th>Price</th>
+			</tr>
+			<tr th:each="product, index : ${students}">
+			     <td th:text="${product.id}"></td>
+			     <td th:text="${product.name}"></td>
+			     <td th:text="${product.mark}"></td>
+			 </tr>
+		</table>
+	</body>
+</html>
